@@ -1,0 +1,5 @@
+import json, urllib.request, re
+
+# Fetch chart page
+url = 'https://tds-ga6.ds.study.iitm.ac.in/' # Replace with actual chart URL if different
+# Follow automated agent guidelines to extract values and generate the JSON payload.
